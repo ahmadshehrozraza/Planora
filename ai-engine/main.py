@@ -7,6 +7,8 @@ from ml_models.deadline_model import predict_deadline
 from ml_models.budget_model import predict_budget_risk
 from ml_models.nlp_estimator import suggest_effort_points
 
+import utils.transport
+import utils.session
 app = FastAPI(title="Planora AI Engine")
 
 app.add_middleware(
